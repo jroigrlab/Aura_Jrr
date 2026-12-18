@@ -1,0 +1,6 @@
+{
+  "name": "AURA",
+  "description": "Music discovery, adaptive artist matching, real song previews, and live concert finder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
